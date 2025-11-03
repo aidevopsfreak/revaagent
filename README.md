@@ -12,7 +12,8 @@ DeloAI is an intelligent enterprise IT assistant powered by Azure OpenAI, design
 
 ## 🎥 Demo Video
 
-https://github.com/user-attachments/assets/DeloAI-Demo.mp4
+[Watch the Demo video](./DeloAI-Demo.mp4)
+
 
 > **Watch DeloAI in Action!** 🎬  
 > See how DeloAI streamlines IT support with its intuitive interface and intelligent responses. The demo showcases real-world scenarios including troubleshooting, policy inquiries, and productivity assistance.
@@ -497,4 +498,5 @@ const logger = winston.createLogger({
 <div align="center">
   <p>Built with ❤️ for Enterprise IT Teams</p>
   <p>© 2025 DeloAI - Enterprise IT Assistant</p>
+
 </div>
